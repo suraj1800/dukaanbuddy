@@ -1,0 +1,5500 @@
+{
+  "total": 305,
+  "counts": {
+    "en": 105,
+    "ta": 100,
+    "hi": 100
+  },
+  "cases": [
+    {
+      "transcript": "Add 250 credit for Ramesh",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ramesh",
+      "expected_amount": 250
+    },
+    {
+      "transcript": "Add 500 udhaar for Suresh",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Suresh",
+      "expected_amount": 500
+    },
+    {
+      "transcript": "Credit 120 to Lakshmi",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 120
+    },
+    {
+      "transcript": "Add 100 rupees credit for Anand",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Anand",
+      "expected_amount": 100
+    },
+    {
+      "transcript": "Priya credit 350",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Priya",
+      "expected_amount": 350
+    },
+    {
+      "transcript": "Kumar took 450 on credit",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Kumar",
+      "expected_amount": 450
+    },
+    {
+      "transcript": "Murugan credit 1500",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Murugan",
+      "expected_amount": 1500
+    },
+    {
+      "transcript": "Add 2k credit to Ramesh",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ramesh",
+      "expected_amount": 2000
+    },
+    {
+      "transcript": "Give 300 udhaar to Suresh",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Suresh",
+      "expected_amount": 300
+    },
+    {
+      "transcript": "Add two fifty credit for Ramesh",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ramesh",
+      "expected_amount": 250
+    },
+    {
+      "transcript": "Add 125 credit for Suresh",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Suresh",
+      "expected_amount": 125
+    },
+    {
+      "transcript": "Add 150 credit for Lakshmi",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 150
+    },
+    {
+      "transcript": "Add 175 credit for Anand",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Anand",
+      "expected_amount": 175
+    },
+    {
+      "transcript": "Add 200 credit for Priya",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Priya",
+      "expected_amount": 200
+    },
+    {
+      "transcript": "Add 225 credit for Kumar",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Kumar",
+      "expected_amount": 225
+    },
+    {
+      "transcript": "Add 250 credit for Murugan",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Murugan",
+      "expected_amount": 250
+    },
+    {
+      "transcript": "Add 275 credit for Ganesh",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ganesh",
+      "expected_amount": 275
+    },
+    {
+      "transcript": "Add 300 credit for Susheel",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Susheel",
+      "expected_amount": 300
+    },
+    {
+      "transcript": "Add 325 credit for Ramesh",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ramesh",
+      "expected_amount": 325
+    },
+    {
+      "transcript": "Add 350 credit for Suresh",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Suresh",
+      "expected_amount": 350
+    },
+    {
+      "transcript": "Add 375 credit for Lakshmi",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 375
+    },
+    {
+      "transcript": "Add 400 credit for Anand",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Anand",
+      "expected_amount": 400
+    },
+    {
+      "transcript": "Add 425 credit for Priya",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Priya",
+      "expected_amount": 425
+    },
+    {
+      "transcript": "Add 450 credit for Kumar",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Kumar",
+      "expected_amount": 450
+    },
+    {
+      "transcript": "Add 475 credit for Murugan",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Murugan",
+      "expected_amount": 475
+    },
+    {
+      "transcript": "Add 500 credit for Ganesh",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ganesh",
+      "expected_amount": 500
+    },
+    {
+      "transcript": "Add 525 credit for Susheel",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Susheel",
+      "expected_amount": 525
+    },
+    {
+      "transcript": "Add 550 credit for Ramesh",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ramesh",
+      "expected_amount": 550
+    },
+    {
+      "transcript": "Add 575 credit for Suresh",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Suresh",
+      "expected_amount": 575
+    },
+    {
+      "transcript": "Add 600 credit for Lakshmi",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 600
+    },
+    {
+      "transcript": "Suresh paid 80 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Suresh",
+      "expected_amount": 80
+    },
+    {
+      "transcript": "Lakshmi paid 110 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 110
+    },
+    {
+      "transcript": "Anand paid 140 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Anand",
+      "expected_amount": 140
+    },
+    {
+      "transcript": "Priya paid 170 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Priya",
+      "expected_amount": 170
+    },
+    {
+      "transcript": "Kumar paid 200 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Kumar",
+      "expected_amount": 200
+    },
+    {
+      "transcript": "Murugan paid 230 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Murugan",
+      "expected_amount": 230
+    },
+    {
+      "transcript": "Ganesh paid 260 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Ganesh",
+      "expected_amount": 260
+    },
+    {
+      "transcript": "Susheel paid 290 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Susheel",
+      "expected_amount": 290
+    },
+    {
+      "transcript": "Ramesh paid 320 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Ramesh",
+      "expected_amount": 320
+    },
+    {
+      "transcript": "Suresh paid 350 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Suresh",
+      "expected_amount": 350
+    },
+    {
+      "transcript": "Lakshmi paid 380 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 380
+    },
+    {
+      "transcript": "Anand paid 410 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Anand",
+      "expected_amount": 410
+    },
+    {
+      "transcript": "Priya paid 440 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Priya",
+      "expected_amount": 440
+    },
+    {
+      "transcript": "Kumar paid 470 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Kumar",
+      "expected_amount": 470
+    },
+    {
+      "transcript": "Murugan paid 500 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Murugan",
+      "expected_amount": 500
+    },
+    {
+      "transcript": "Ganesh paid 530 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Ganesh",
+      "expected_amount": 530
+    },
+    {
+      "transcript": "Susheel paid 560 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Susheel",
+      "expected_amount": 560
+    },
+    {
+      "transcript": "Ramesh paid 590 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Ramesh",
+      "expected_amount": 590
+    },
+    {
+      "transcript": "Suresh paid 620 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Suresh",
+      "expected_amount": 620
+    },
+    {
+      "transcript": "Lakshmi paid 650 rupees",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 650
+    },
+    {
+      "transcript": "How much does Suresh owe",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Suresh",
+      "expected_amount": null
+    },
+    {
+      "transcript": "How much does Lakshmi owe",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Lakshmi",
+      "expected_amount": null
+    },
+    {
+      "transcript": "How much does Anand owe",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Anand",
+      "expected_amount": null
+    },
+    {
+      "transcript": "How much does Priya owe",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Priya",
+      "expected_amount": null
+    },
+    {
+      "transcript": "How much does Kumar owe",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Kumar",
+      "expected_amount": null
+    },
+    {
+      "transcript": "How much does Murugan owe",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Murugan",
+      "expected_amount": null
+    },
+    {
+      "transcript": "How much does Ganesh owe",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Ganesh",
+      "expected_amount": null
+    },
+    {
+      "transcript": "How much does Susheel owe",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Susheel",
+      "expected_amount": null
+    },
+    {
+      "transcript": "How much does Ramesh owe",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Ramesh",
+      "expected_amount": null
+    },
+    {
+      "transcript": "How much does Suresh owe",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Suresh",
+      "expected_amount": null
+    },
+    {
+      "transcript": "How much does Lakshmi owe",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Lakshmi",
+      "expected_amount": null
+    },
+    {
+      "transcript": "How much does Anand owe",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Anand",
+      "expected_amount": null
+    },
+    {
+      "transcript": "How much does Priya owe",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Priya",
+      "expected_amount": null
+    },
+    {
+      "transcript": "How much does Kumar owe",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Kumar",
+      "expected_amount": null
+    },
+    {
+      "transcript": "How much does Murugan owe",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Murugan",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Clear Suresh credit balance",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Suresh",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Clear Lakshmi credit balance",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Clear Anand credit balance",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Anand",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Clear Priya credit balance",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Priya",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Clear Kumar credit balance",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Kumar",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Clear Murugan credit balance",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Murugan",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Clear Ganesh credit balance",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Ganesh",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Delete customer Suresh",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Suresh",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Delete customer Lakshmi",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Delete customer Anand",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Anand",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Delete customer Priya",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Priya",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Delete customer Kumar",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Kumar",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Delete customer Murugan",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Murugan",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Delete customer Ganesh",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Ganesh",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Delete customer Susheel",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Susheel",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Add rice and sugar to purchase list",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Add dal and oil to purchase list",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Add tea powder and biscuits to purchase list",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Add soap and detergent to purchase list",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Add wheat flour to purchase list",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Add mustard seeds to purchase list",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Add salt and pepper to purchase list",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Add chilli powder to purchase list",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Add toothpaste and brush to purchase list",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Add coffee powder to purchase list",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Add dry fruits and almonds to purchase list",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Add turmeric powder to purchase list",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Add ghee and butter to purchase list",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Add bread and eggs to purchase list",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Add onions and potatoes to purchase list",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Daily summary",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "daily_summary",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Show today report",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "daily_summary",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "What is today hisab",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "daily_summary",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Give summary of today",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "daily_summary",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Show total report",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "daily_summary",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Hello",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "unknown",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Good morning",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "unknown",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "What is the weather",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "unknown",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Tell me a joke",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "unknown",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Who are you",
+      "language": "en",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "unknown",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Ramesh ku 250 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ramesh",
+      "expected_amount": 250
+    },
+    {
+      "transcript": "ரமேஷுக்கு 250 ரூபாய் கடன் சேர்",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ramesh",
+      "expected_amount": 250
+    },
+    {
+      "transcript": "ரமேஷுக்கு இருநூறு ரூபாய் கடன்",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ramesh",
+      "expected_amount": 200
+    },
+    {
+      "transcript": "சுரேஷுக்கு ஐந்நூறு கடன் எழுதுங்க",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Suresh",
+      "expected_amount": 500
+    },
+    {
+      "transcript": "Suresh 300 kudutharu",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Suresh",
+      "expected_amount": 300
+    },
+    {
+      "transcript": "சுரேஷ் 300 ரூபாய் கொடுத்தார்",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Suresh",
+      "expected_amount": 300
+    },
+    {
+      "transcript": "Lakshmi evlo baaki",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Lakshmi",
+      "expected_amount": null
+    },
+    {
+      "transcript": "லட்சுமி பாக்கி எவ்வளவு",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Lakshmi",
+      "expected_amount": null
+    },
+    {
+      "transcript": "அரிசி மற்றும் சர்க்கரை வேண்டும்",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "இன்றைய சுருக்கம் சொல்லுங்க",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "daily_summary",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Suresh-ku 120 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Suresh",
+      "expected_amount": 120
+    },
+    {
+      "transcript": "Lakshmi-ku 140 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 140
+    },
+    {
+      "transcript": "Anand-ku 160 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Anand",
+      "expected_amount": 160
+    },
+    {
+      "transcript": "Priya-ku 180 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Priya",
+      "expected_amount": 180
+    },
+    {
+      "transcript": "Kumar-ku 200 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Kumar",
+      "expected_amount": 200
+    },
+    {
+      "transcript": "Murugan-ku 220 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Murugan",
+      "expected_amount": 220
+    },
+    {
+      "transcript": "Ganesh-ku 240 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ganesh",
+      "expected_amount": 240
+    },
+    {
+      "transcript": "Susheel-ku 260 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Susheel",
+      "expected_amount": 260
+    },
+    {
+      "transcript": "Ramesh-ku 280 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ramesh",
+      "expected_amount": 280
+    },
+    {
+      "transcript": "Suresh-ku 300 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Suresh",
+      "expected_amount": 300
+    },
+    {
+      "transcript": "Lakshmi-ku 320 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 320
+    },
+    {
+      "transcript": "Anand-ku 340 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Anand",
+      "expected_amount": 340
+    },
+    {
+      "transcript": "Priya-ku 360 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Priya",
+      "expected_amount": 360
+    },
+    {
+      "transcript": "Kumar-ku 380 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Kumar",
+      "expected_amount": 380
+    },
+    {
+      "transcript": "Murugan-ku 400 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Murugan",
+      "expected_amount": 400
+    },
+    {
+      "transcript": "Ganesh-ku 420 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ganesh",
+      "expected_amount": 420
+    },
+    {
+      "transcript": "Susheel-ku 440 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Susheel",
+      "expected_amount": 440
+    },
+    {
+      "transcript": "Ramesh-ku 460 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ramesh",
+      "expected_amount": 460
+    },
+    {
+      "transcript": "Suresh-ku 480 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Suresh",
+      "expected_amount": 480
+    },
+    {
+      "transcript": "Lakshmi-ku 500 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 500
+    },
+    {
+      "transcript": "Anand-ku 520 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Anand",
+      "expected_amount": 520
+    },
+    {
+      "transcript": "Priya-ku 540 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Priya",
+      "expected_amount": 540
+    },
+    {
+      "transcript": "Kumar-ku 560 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Kumar",
+      "expected_amount": 560
+    },
+    {
+      "transcript": "Murugan-ku 580 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Murugan",
+      "expected_amount": 580
+    },
+    {
+      "transcript": "Ganesh-ku 600 kadan pannunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ganesh",
+      "expected_amount": 600
+    },
+    {
+      "transcript": "Suresh vanginen 75",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Suresh",
+      "expected_amount": 75
+    },
+    {
+      "transcript": "Lakshmi vanginen 100",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 100
+    },
+    {
+      "transcript": "Anand vanginen 125",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Anand",
+      "expected_amount": 125
+    },
+    {
+      "transcript": "Priya vanginen 150",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Priya",
+      "expected_amount": 150
+    },
+    {
+      "transcript": "Kumar vanginen 175",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Kumar",
+      "expected_amount": 175
+    },
+    {
+      "transcript": "Murugan vanginen 200",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Murugan",
+      "expected_amount": 200
+    },
+    {
+      "transcript": "Ganesh vanginen 225",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Ganesh",
+      "expected_amount": 225
+    },
+    {
+      "transcript": "Susheel vanginen 250",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Susheel",
+      "expected_amount": 250
+    },
+    {
+      "transcript": "Ramesh vanginen 275",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Ramesh",
+      "expected_amount": 275
+    },
+    {
+      "transcript": "Suresh vanginen 300",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Suresh",
+      "expected_amount": 300
+    },
+    {
+      "transcript": "Lakshmi vanginen 325",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 325
+    },
+    {
+      "transcript": "Anand vanginen 350",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Anand",
+      "expected_amount": 350
+    },
+    {
+      "transcript": "Priya vanginen 375",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Priya",
+      "expected_amount": 375
+    },
+    {
+      "transcript": "Kumar vanginen 400",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Kumar",
+      "expected_amount": 400
+    },
+    {
+      "transcript": "Murugan vanginen 425",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Murugan",
+      "expected_amount": 425
+    },
+    {
+      "transcript": "Ganesh vanginen 450",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Ganesh",
+      "expected_amount": 450
+    },
+    {
+      "transcript": "Susheel vanginen 475",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Susheel",
+      "expected_amount": 475
+    },
+    {
+      "transcript": "Ramesh vanginen 500",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Ramesh",
+      "expected_amount": 500
+    },
+    {
+      "transcript": "Suresh vanginen 525",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Suresh",
+      "expected_amount": 525
+    },
+    {
+      "transcript": "Lakshmi vanginen 550",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 550
+    },
+    {
+      "transcript": "Suresh baaki evlo",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Suresh",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Lakshmi baaki evlo",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Lakshmi",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Anand baaki evlo",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Anand",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Priya baaki evlo",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Priya",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Kumar baaki evlo",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Kumar",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Murugan baaki evlo",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Murugan",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Ganesh baaki evlo",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Ganesh",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Susheel baaki evlo",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Susheel",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Ramesh baaki evlo",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Ramesh",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Suresh baaki evlo",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Suresh",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Lakshmi baaki evlo",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Lakshmi",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Anand baaki evlo",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Anand",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Priya baaki evlo",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Priya",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Kumar baaki evlo",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Kumar",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Murugan baaki evlo",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Murugan",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Suresh kadan azhi",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Suresh",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Lakshmi kadan azhi",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Anand kadan azhi",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Anand",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Priya kadan azhi",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Priya",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Kumar kadan azhi",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Kumar",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Murugan kadan azhi",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Murugan",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Ganesh kadan azhi",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Ganesh",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Suresh peyarai neekku",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Suresh",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Lakshmi peyarai neekku",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Anand peyarai neekku",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Anand",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Priya peyarai neekku",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Priya",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Kumar peyarai neekku",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Kumar",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Murugan peyarai neekku",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Murugan",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Ganesh peyarai neekku",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Ganesh",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Susheel peyarai neekku",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Susheel",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "பருப்பு மற்றும் எண்ணெய் 1 வேண்டும்",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "பருப்பு மற்றும் எண்ணெய் 2 வேண்டும்",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "பருப்பு மற்றும் எண்ணெய் 3 வேண்டும்",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "பருப்பு மற்றும் எண்ணெய் 4 வேண்டும்",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "பருப்பு மற்றும் எண்ணெய் 5 வேண்டும்",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "பருப்பு மற்றும் எண்ணெய் 6 வேண்டும்",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "பருப்பு மற்றும் எண்ணெய் 7 வேண்டும்",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "பருப்பு மற்றும் எண்ணெய் 8 வேண்டும்",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "பருப்பு மற்றும் எண்ணெய் 9 வேண்டும்",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "இன்றைய சுருக்கம்",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "daily_summary",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "இன்னைக்கு கணக்கு சொல்லு",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "daily_summary",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Today hisab sollunga",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "daily_summary",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "வணக்கம்",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "unknown",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "காலை வணக்கம்",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "unknown",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "எப்படி இருக்கீங்க",
+      "language": "ta",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "unknown",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "रमेश के नाम 250 उधार जोड़ो",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ramesh",
+      "expected_amount": 250
+    },
+    {
+      "transcript": "Ramesh ke naam 250 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ramesh",
+      "expected_amount": 250
+    },
+    {
+      "transcript": "रमेश के खाते में दो सौ पचास रुपये उधार",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ramesh",
+      "expected_amount": 250
+    },
+    {
+      "transcript": "सुरेश से 300 मिले",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Suresh",
+      "expected_amount": 300
+    },
+    {
+      "transcript": "Suresh se 300 rupaye mile",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Suresh",
+      "expected_amount": 300
+    },
+    {
+      "transcript": "Lakshmi ka bakaya kitna hai",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Lakshmi",
+      "expected_amount": null
+    },
+    {
+      "transcript": "लक्ष्मी का बकाया कितना है",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Lakshmi",
+      "expected_amount": null
+    },
+    {
+      "transcript": "चावल और चीनी चाहिए",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "आज का सारांश बताओ",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "daily_summary",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Aaj ka hisab",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "daily_summary",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Suresh ke naam 170 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Suresh",
+      "expected_amount": 170
+    },
+    {
+      "transcript": "Lakshmi ke naam 190 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 190
+    },
+    {
+      "transcript": "Anand ke naam 210 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Anand",
+      "expected_amount": 210
+    },
+    {
+      "transcript": "Priya ke naam 230 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Priya",
+      "expected_amount": 230
+    },
+    {
+      "transcript": "Kumar ke naam 250 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Kumar",
+      "expected_amount": 250
+    },
+    {
+      "transcript": "Murugan ke naam 270 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Murugan",
+      "expected_amount": 270
+    },
+    {
+      "transcript": "Ganesh ke naam 290 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ganesh",
+      "expected_amount": 290
+    },
+    {
+      "transcript": "Susheel ke naam 310 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Susheel",
+      "expected_amount": 310
+    },
+    {
+      "transcript": "Ramesh ke naam 330 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ramesh",
+      "expected_amount": 330
+    },
+    {
+      "transcript": "Suresh ke naam 350 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Suresh",
+      "expected_amount": 350
+    },
+    {
+      "transcript": "Lakshmi ke naam 370 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 370
+    },
+    {
+      "transcript": "Anand ke naam 390 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Anand",
+      "expected_amount": 390
+    },
+    {
+      "transcript": "Priya ke naam 410 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Priya",
+      "expected_amount": 410
+    },
+    {
+      "transcript": "Kumar ke naam 430 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Kumar",
+      "expected_amount": 430
+    },
+    {
+      "transcript": "Murugan ke naam 450 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Murugan",
+      "expected_amount": 450
+    },
+    {
+      "transcript": "Ganesh ke naam 470 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ganesh",
+      "expected_amount": 470
+    },
+    {
+      "transcript": "Susheel ke naam 490 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Susheel",
+      "expected_amount": 490
+    },
+    {
+      "transcript": "Ramesh ke naam 510 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ramesh",
+      "expected_amount": 510
+    },
+    {
+      "transcript": "Suresh ke naam 530 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Suresh",
+      "expected_amount": 530
+    },
+    {
+      "transcript": "Lakshmi ke naam 550 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 550
+    },
+    {
+      "transcript": "Anand ke naam 570 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Anand",
+      "expected_amount": 570
+    },
+    {
+      "transcript": "Priya ke naam 590 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Priya",
+      "expected_amount": 590
+    },
+    {
+      "transcript": "Kumar ke naam 610 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Kumar",
+      "expected_amount": 610
+    },
+    {
+      "transcript": "Murugan ke naam 630 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Murugan",
+      "expected_amount": 630
+    },
+    {
+      "transcript": "Ganesh ke naam 650 udhar jodo",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_credit",
+      "expected_customer": "Ganesh",
+      "expected_amount": 650
+    },
+    {
+      "transcript": "Suresh se 125 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Suresh",
+      "expected_amount": 125
+    },
+    {
+      "transcript": "Lakshmi se 150 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 150
+    },
+    {
+      "transcript": "Anand se 175 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Anand",
+      "expected_amount": 175
+    },
+    {
+      "transcript": "Priya se 200 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Priya",
+      "expected_amount": 200
+    },
+    {
+      "transcript": "Kumar se 225 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Kumar",
+      "expected_amount": 225
+    },
+    {
+      "transcript": "Murugan se 250 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Murugan",
+      "expected_amount": 250
+    },
+    {
+      "transcript": "Ganesh se 275 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Ganesh",
+      "expected_amount": 275
+    },
+    {
+      "transcript": "Susheel se 300 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Susheel",
+      "expected_amount": 300
+    },
+    {
+      "transcript": "Ramesh se 325 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Ramesh",
+      "expected_amount": 325
+    },
+    {
+      "transcript": "Suresh se 350 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Suresh",
+      "expected_amount": 350
+    },
+    {
+      "transcript": "Lakshmi se 375 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 375
+    },
+    {
+      "transcript": "Anand se 400 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Anand",
+      "expected_amount": 400
+    },
+    {
+      "transcript": "Priya se 425 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Priya",
+      "expected_amount": 425
+    },
+    {
+      "transcript": "Kumar se 450 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Kumar",
+      "expected_amount": 450
+    },
+    {
+      "transcript": "Murugan se 475 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Murugan",
+      "expected_amount": 475
+    },
+    {
+      "transcript": "Ganesh se 500 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Ganesh",
+      "expected_amount": 500
+    },
+    {
+      "transcript": "Susheel se 525 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Susheel",
+      "expected_amount": 525
+    },
+    {
+      "transcript": "Ramesh se 550 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Ramesh",
+      "expected_amount": 550
+    },
+    {
+      "transcript": "Suresh se 575 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Suresh",
+      "expected_amount": 575
+    },
+    {
+      "transcript": "Lakshmi se 600 rupaye jama",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_payment",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 600
+    },
+    {
+      "transcript": "Suresh ka baki kitna hai",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Suresh",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Lakshmi ka baki kitna hai",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Lakshmi",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Anand ka baki kitna hai",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Anand",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Priya ka baki kitna hai",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Priya",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Kumar ka baki kitna hai",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Kumar",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Murugan ka baki kitna hai",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Murugan",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Ganesh ka baki kitna hai",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Ganesh",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Susheel ka baki kitna hai",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Susheel",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Ramesh ka baki kitna hai",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Ramesh",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Suresh ka baki kitna hai",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Suresh",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Lakshmi ka baki kitna hai",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Lakshmi",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Anand ka baki kitna hai",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Anand",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Priya ka baki kitna hai",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Priya",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Kumar ka baki kitna hai",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Kumar",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Murugan ka baki kitna hai",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "check_balance",
+      "expected_customer": "Murugan",
+      "expected_amount": null
+    },
+    {
+      "transcript": "Suresh ka udhar hata do",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Suresh",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Lakshmi ka udhar hata do",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Anand ka udhar hata do",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Anand",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Priya ka udhar hata do",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Priya",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Kumar ka udhar hata do",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Kumar",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Murugan ka udhar hata do",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Murugan",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Ganesh ka udhar hata do",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "clear_credit",
+      "expected_customer": "Ganesh",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Suresh ko hatao",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Suresh",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Lakshmi ko hatao",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Lakshmi",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Anand ko hatao",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Anand",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Priya ko hatao",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Priya",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Kumar ko hatao",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Kumar",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Murugan ko hatao",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Murugan",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Ganesh ko hatao",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Ganesh",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "Susheel ko hatao",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "delete_customer",
+      "expected_customer": "Susheel",
+      "expected_amount": 0
+    },
+    {
+      "transcript": "दाल और तेल 1 पैकेट चाहिए",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "दाल और तेल 2 पैकेट चाहिए",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "दाल और तेल 3 पैकेट चाहिए",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "दाल और तेल 4 पैकेट चाहिए",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "दाल और तेल 5 पैकेट चाहिए",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "दाल और तेल 6 पैकेट चाहिए",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "दाल और तेल 7 पैकेट चाहिए",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "दाल और तेल 8 पैकेट चाहिए",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "दाल और तेल 9 पैकेट चाहिए",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "add_items",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "आज का हिसाब",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "daily_summary",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "आज की रिपोर्ट दिखाओ",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "daily_summary",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "Summary batao",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "daily_summary",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "नमस्ते",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "unknown",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "शुभ प्रभात",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "unknown",
+      "expected_customer": null,
+      "expected_amount": null
+    },
+    {
+      "transcript": "आप कौन हो",
+      "language": "hi",
+      "customers": [
+        "Ramesh",
+        "Suresh",
+        "Lakshmi",
+        "Anand",
+        "Priya",
+        "Kumar",
+        "Murugan",
+        "Ganesh",
+        "Susheel"
+      ],
+      "expected_intent": "unknown",
+      "expected_customer": null,
+      "expected_amount": null
+    }
+  ]
+}

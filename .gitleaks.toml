@@ -1,0 +1,19 @@
+title = "Smart Kirana AI — Gitleaks Security Scan Rules"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Allowed placeholders and dummy strings in documentation and tests"
+paths = [
+  '''\.env\.example$''',
+  '''docs/.*''',
+  '''models/tests/eval_dataset\.json$''',
+]
+regexes = [
+  '''your_anthropic_api_key_here''',
+  '''dukaanbuddy_shared_internal_secret_change_in_prod''',
+  '''dukaanbuddy_dev_jwt_secret_min_32_characters_12345''',
+  '''dukaanbuddy_dev_jwt_refresh_secret_min_32_chars_12345''',
+  '''demo-token''',
+]

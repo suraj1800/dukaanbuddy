@@ -1,0 +1,22 @@
+{
+  "short_name": "SmartKirana",
+  "name": "Smart Kirana AI — Voice Assistant",
+  "description": "Voice-first ledger for small kirana and dukaan owners. Speak. Confirm. Save.",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "display": "standalone",
+  "orientation": "portrait"
+}

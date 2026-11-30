@@ -1,0 +1,151 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Shop {
+  id              String         @id @default(uuid())
+  name            String
+  ownerPhone      String         @unique @map("owner_phone")
+  defaultLanguage String         @default("ta") @map("default_language")
+  address         String?
+  createdAt       DateTime       @default(now()) @map("created_at")
+  updatedAt       DateTime       @updatedAt @map("updated_at")
+
+  users           User[]
+  customers       Customer[]
+  transactions    Transaction[]
+  purchaseItems   PurchaseItem[]
+  parseLogs       ParseLog[]
+  auditLogs       AuditLog[]
+
+  @@map("shops")
+}
+
+model User {
+  id          String    @id @default(uuid())
+  shopId      String    @map("shop_id")
+  phone       String    @unique
+  name        String
+  role        String    @default("OWNER") // OWNER, ASSISTANT
+  lastLoginAt DateTime? @map("last_login_at")
+  createdAt   DateTime  @default(now()) @map("created_at")
+  updatedAt   DateTime  @updatedAt @map("updated_at")
+
+  shop        Shop      @relation(fields: [shopId], references: [id], onDelete: Cascade)
+  auditLogs   AuditLog[]
+
+  @@map("users")
+}
+
+model Customer {
+  id           String          @id @default(uuid())
+  shopId       String          @map("shop_id")
+  name         String
+  phone        String?
+  balancePaise BigInt          @default(0) @map("balance_paise") // Integer paise
+  isDeleted    Boolean         @default(false) @map("is_deleted")
+  deletedAt    DateTime?       @map("deleted_at")
+  createdAt    DateTime        @default(now()) @map("created_at")
+  updatedAt    DateTime        @updatedAt @map("updated_at")
+
+  shop         Shop            @relation(fields: [shopId], references: [id], onDelete: Cascade)
+  aliases      CustomerAlias[]
+  transactions Transaction[]
+
+  @@index([shopId, isDeleted])
+  @@map("customers")
+}
+
+model CustomerAlias {
+  id         String   @id @default(uuid())
+  customerId String   @map("customer_id")
+  alias      String
+  language   String   @default("en") // en, ta, hi
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  customer   Customer @relation(fields: [customerId], references: [id], onDelete: Cascade)
+
+  @@index([customerId])
+  @@map("customer_aliases")
+}
+
+model Transaction {
+  id                   String    @id @default(uuid())
+  shopId               String    @map("shop_id")
+  customerId           String    @map("customer_id")
+  userId               String?   @map("user_id")
+  type                 String    // credit, payment, clear
+  amountPaise          BigInt    @map("amount_paise") // Strictly positive integer paise
+  previousBalancePaise BigInt    @default(0) @map("previous_balance_paise")
+  newBalancePaise      BigInt    @default(0) @map("new_balance_paise")
+  source               String    @default("voice") // voice, typed, sync
+  rawTranscript        String?   @map("raw_transcript")
+  confirmed            Boolean   @default(false) // Safety guarantee: must be true
+  idempotencyKey       String    @unique @map("idempotency_key")
+  isDeleted            Boolean   @default(false) @map("is_deleted")
+  deletedAt            DateTime? @map("deleted_at")
+  createdAt            DateTime  @default(now()) @map("created_at")
+
+  shop                 Shop      @relation(fields: [shopId], references: [id], onDelete: Cascade)
+  customer             Customer  @relation(fields: [customerId], references: [id], onDelete: Cascade)
+
+  @@index([shopId, createdAt])
+  @@index([customerId])
+  @@map("transactions")
+}
+
+model PurchaseItem {
+  id        String   @id @default(uuid())
+  shopId    String   @map("shop_id")
+  itemName  String   @map("item_name")
+  quantity  Int      @default(1)
+  unit      String   @default("packets")
+  checked   Boolean  @default(false)
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  shop      Shop     @relation(fields: [shopId], references: [id], onDelete: Cascade)
+
+  @@index([shopId])
+  @@map("purchase_items")
+}
+
+model ParseLog {
+  id                  String   @id @default(uuid())
+  shopId              String?  @map("shop_id")
+  language            String
+  parserType          String   @default("claude_haiku") @map("parser_type")
+  confidence          Float    @default(1.0)
+  detectedIntent      String   @map("detected_intent")
+  clarificationNeeded Boolean  @default(false) @map("clarification_needed")
+  latencyMs           Int      @default(0) @map("latency_ms")
+  createdAt           DateTime @default(now()) @map("created_at")
+
+  shop                Shop?    @relation(fields: [shopId], references: [id], onDelete: SetNull)
+
+  @@index([shopId, createdAt])
+  @@map("parse_logs")
+}
+
+model AuditLog {
+  id         String   @id @default(uuid())
+  shopId     String?  @map("shop_id")
+  userId     String?  @map("user_id")
+  action     String   // e.g. TRANSACTION_CREATED, CUSTOMER_DELETED
+  entityType String   @map("entity_type")
+  entityId   String?  @map("entity_id")
+  metadata   Json?
+  ipAddress  String?  @map("ip_address")
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  shop       Shop?    @relation(fields: [shopId], references: [id], onDelete: SetNull)
+  user       User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([shopId, createdAt])
+  @@map("audit_logs")
+}

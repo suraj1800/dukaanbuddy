@@ -1,0 +1,16 @@
+{
+  "name": "dukaanbuddy-monorepo",
+  "version": "1.0.0",
+  "description": "Smart Kirana AI — Voice-first digital ledger for small kirana stores",
+  "private": true,
+  "scripts": {
+    "build:all": "npm --prefix backend run build && npm --prefix frontend run build",
+    "build:backend": "npm --prefix backend run build",
+    "build:frontend": "npm --prefix frontend run build",
+    "eval:models": "python models/tests/evaluate.py"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ]
+}
