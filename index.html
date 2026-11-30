@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>Smart Kirana AI – Voice Assistant</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --panel: #ffffff;
+      --bubble: #f1f1f1;
+      --line: #000000;
+      --text: #000000;
+      --muted: #000000;
+      --soft: #d9d9d9;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      background: var(--bg);
+      font-family: Arial, Helvetica, sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 20px 14px 40px;
+    }
+
+    .app {
+      width: min(760px, 100%);
+      text-align: center;
+    }
+
+    h1 {
+      font-size: clamp(26px, 6vw, 40px);
+      margin: 0 0 6px;
+      letter-spacing: -.8px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: clamp(15px, 3.5vw, 20px);
+      margin: 0 0 18px;
+    }
+
+    .langbar {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    select {
+      background: #fff;
+      color: #000;
+      border: 2px solid var(--line);
+      border-radius: 16px;
+      padding: 10px 14px;
+      font-size: 16px;
+    }
+
+    label.chk {
+      color: var(--muted);
+      font-size: 14px;
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+
+    input[type=checkbox] {
+      accent-color: #000;
+    }
+
+    .mic {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      margin: 0 auto 12px;
+      display: block;
+      padding: 0;
+      font-size: 54px;
+      border: 3px solid #000;
+      color: #000;
+      cursor: pointer;
+      background: #fff;
+      transition: transform .15s ease, background .15s ease;
+    }
+
+    .mic:active {
+      transform: scale(.96);
+    }
+
+    .mic.listening {
+      background: #e6e6e6;
+      animation: pulse 1.1s infinite;
+    }
+
+    .mic.speaking {
+      background: #f1f1f1;
+      animation: pulse 1.6s infinite;
+    }
+
+    .mic.thinking {
+      opacity: .6;
+    }
+
+    @keyframes pulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(0, 0, 0, .35)
+      }
+
+      70% {
+        box-shadow: 0 0 0 34px rgba(0, 0, 0, 0)
+      }
+
+      100% {
+        box-shadow: 0 0 0 0 rgba(0, 0, 0, 0)
+      }
+    }
+
+    .live {
+      min-height: 30px;
+      color: #000;
+      font-size: 18px;
+      margin: 6px 0 4px;
+      overflow-wrap: anywhere;
+    }
+
+    .status {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 14px;
+    }
+
+    .status.err {
+      color: #000;
+      font-weight: bold;
+    }
+
+    .hints {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin-bottom: 18px;
+    }
+
+    .hints button {
+      font-size: 14px;
+      padding: 8px 12px;
+      border-radius: 16px;
+    }
+
+    .chat {
+      border: 2px solid var(--line);
+      border-radius: 28px;
+      background: #fff;
+      padding: 20px 16px 16px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .messages {
+      height: 320px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      overflow-y: auto;
+      padding-bottom: 12px;
+    }
+
+    .message {
+      max-width: 86%;
+      padding: 14px 18px;
+      border-radius: 20px;
+      font-size: 17px;
+      line-height: 1.5;
+      overflow-wrap: anywhere;
+      color: #000;
+    }
+
+    .bot {
+      background: var(--bubble);
+      border: 1px solid var(--soft);
+      align-self: flex-start;
+    }
+
+    .user {
+      background: #fff;
+      border: 2px solid #000;
+      align-self: flex-end;
+    }
+
+    .controls {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 10px;
+    }
+
+    input[type=text] {
+      min-width: 0;
+      width: 100%;
+      padding: 14px 18px;
+      border-radius: 20px;
+      border: 2px solid var(--line);
+      background: #fff;
+      color: #000;
+      font-size: 16px;
+      outline: none;
+    }
+
+    input[type=text]::placeholder {
+      color: #555;
+    }
+
+    button {
+      border: 2px solid var(--line);
+      color: #000;
+      background: #fff;
+      border-radius: 20px;
+      padding: 12px 18px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: .18s ease;
+    }
+
+    button:hover {
+      background: #eee;
+    }
+
+    .tools {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .tools button {
+      flex: 1 1 90px;
+    }
+
+    .dash {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      text-align: left;
+    }
+
+    @media (max-width:560px) {
+      .dash {
+        grid-template-columns: 1fr
+      }
+
+      .mic {
+        width: 120px;
+        height: 120px;
+        font-size: 46px
+      }
+
+      .message {
+        max-width: 94%
+      }
+    }
+
+    .card {
+      border: 2px solid var(--line);
+      border-radius: 22px;
+      background: #fff;
+      padding: 16px;
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--soft);
+      font-size: 16px;
+    }
+
+    .row:last-child {
+      border-bottom: none;
+    }
+
+    .amt {
+      color: #000;
+      font-weight: bold;
+    }
+
+    .amt.due {
+      color: #000;
+    }
+
+    .x {
+      padding: 0 8px;
+      border-radius: 10px;
+      font-size: 14px;
+    }
+
+    .total {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 8px;
+    }
+
+    .link {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      text-decoration: underline;
+      padding: 6px 0 0;
+    }
+
+    .link:hover {
+      background: transparent;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="app">
+    <h1>Smart Kirana AI</h1>
+    <p class="subtitle">Speak. Confirm. Save.</p>
+
+    <div class="langbar">
+      <select id="langSel" aria-label="Language">
+        <option value="en">English</option>
+        <option value="ta">தமிழ் (Tamil)</option>
+        <option value="hi">हिन्दी (Hindi)</option>
+      </select>
+      <label class="chk"><input type="checkbox" id="ttsOn" checked /> Voice replies</label>
+      <label class="chk"><input type="checkbox" id="autoListen" checked /> Auto-listen after question</label>
+    </div>
+
+    <button class="mic" id="micBtn" aria-label="Tap to speak">🎙️</button>
+    <div class="live" id="live"></div>
+    <div class="status" id="status">Tap the mic and speak</div>
+    <div class="hints" id="hints"></div>
+
+    <section class="chat" aria-label="Conversation">
+      <div class="messages" id="messages" aria-live="polite"></div>
+      <form class="controls" id="chatForm">
+        <input id="prompt" type="text" placeholder="Or type here..." autocomplete="off" />
+        <button type="submit">Send ➤</button>
+      </form>
+      <div class="tools">
+        <button type="button" id="stopBtn">⏹️ Stop</button>
+        <button type="button" id="clearBtn">🗑️ Clear chat</button>
+      </div>
+    </section>
+
+    <section class="dash">
+      <div class="card">
+        <h2>Customers &amp; balances</h2>
+        <div id="custList"></div>
+        <div class="total" id="totalDue"></div>
+      </div>
+      <div class="card">
+        <h2>Purchase list</h2>
+        <div id="buyList"></div>
+        <button class="link" id="resetBtn">Reset demo data</button>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (() => {
+      "use strict";
+      const $ = (id) => document.getElementById(id);
+
+      /* ================= CONFIG ================= */
+      // Put your server route here (e.g. "/api/parse") to use Claude for understanding.
+      // Leave empty to use the built-in offline parser. Never put API keys in this file.
+      const API_URL = "";
+
+      const LANGS = { en: "en-IN", ta: "ta-IN", hi: "hi-IN" };
+      let lang = localStorage.getItem("kirana.lang") || "en";
+
+      /* ================= DATA ================= */
+      const KEY = "kirana.store.v1";
+      const seed = () => ({
+        customers: [
+          { name: "Ramesh", balance: 500, alias: ["ரமேஷ்", "रमेश"] },
+          { name: "Suresh", balance: 1200, alias: ["சுரேஷ்", "सुरेश"] },
+          { name: "Lakshmi", balance: 0, alias: ["லட்சுமி", "लक्ष्मी"] }
+        ],
+        tx: [], list: []
+      });
+      let db = (() => { try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.customers) return s; } catch (_) { } return seed(); })();
+      const saveDb = () => { try { localStorage.setItem(KEY, JSON.stringify(db)); } catch (_) { } renderDash(); };
+
+      /* ================= TEXT (per language) ================= */
+      const T = {
+        en: {
+          hello: "Hello! Tap the mic and tell me what to do.",
+          confirmCredit: (n, a) => `₹${a} credit for ${n}. Should I save it?`,
+          confirmPay: (n, a) => `₹${a} payment received from ${n}. Should I save it?`,
+          saved: (n, b) => `Done. ${n}'s balance is ₹${b}.`,
+          cancelled: "Okay, cancelled.",
+          balance: (n, b) => `${n} owes ₹${b}.`,
+          notFound: (n) => `I couldn't find ${n}.`,
+          askName: "Whose account is this?",
+          askAmount: "How much amount?",
+          items: (i) => `Added ${i} to the purchase list.`,
+          listEmpty: "Nothing yet.",
+          summary: (n, c, p, t, l) => `Today: ${n} credit entries totalling ₹${c}, ₹${p} received. Total pending ₹${t}. ${l} items on the purchase list.`,
+          sorry: "Sorry, I didn't catch that. Please try again.",
+          yesNo: "Please say yes or no.",
+          hints: ["Add 250 credit for Ramesh", "Ramesh balance", "Add rice and sugar to list", "Suresh paid 300", "Delete Ramesh credit", "Remove Susheel", "Daily summary"]
+        },
+        ta: {
+          hello: "வணக்கம்! மைக்கை தட்டி சொல்லுங்கள்.",
+          confirmCredit: (n, a) => `${n} கணக்கில் ₹${a} கடன். சேமிக்கட்டுமா?`,
+          confirmPay: (n, a) => `${n} இடமிருந்து ₹${a} பணம் பெற்றது. சேமிக்கட்டுமா?`,
+          saved: (n, b) => `சேமித்துவிட்டேன். ${n} பாக்கி ₹${b}.`,
+          cancelled: "சரி, ரத்து செய்தேன்.",
+          balance: (n, b) => `${n} பாக்கி ₹${b}.`,
+          notFound: (n) => `${n} என்ற வாடிக்கையாளர் இல்லை.`,
+          askName: "யாருடைய கணக்கு?",
+          askAmount: "எவ்வளவு தொகை?",
+          items: (i) => `${i} பட்டியலில் சேர்த்தேன்.`,
+          listEmpty: "இன்னும் எதுவும் இல்லை.",
+          summary: (n, c, p, t, l) => `இன்று ${n} கடன் பதிவுகள், மொத்தம் ₹${c}. ₹${p} பெற்றது. மொத்த பாக்கி ₹${t}. வாங்க வேண்டிய பொருட்கள் ${l}.`,
+          sorry: "மன்னிக்கவும், புரியவில்லை. மீண்டும் சொல்லுங்கள்.",
+          yesNo: "ஆம் அல்லது இல்லை என்று சொல்லுங்கள்.",
+          hints: ["ரமேஷுக்கு 250 ரூபாய் கடன் சேர்", "ரமேஷ் பாக்கி எவ்வளவு", "அரிசி சர்க்கரை வேண்டும்", "இன்றைய சுருக்கம்"]
+        },
+        hi: {
+          hello: "नमस्ते! माइक दबाकर बोलिए।",
+          confirmCredit: (n, a) => `${n} के नाम ₹${a} उधार। सेव करूँ?`,
+          confirmPay: (n, a) => `${n} से ₹${a} मिले। सेव करूँ?`,
+          saved: (n, b) => `हो गया। ${n} का बकाया ₹${b} है।`,
+          cancelled: "ठीक है, रद्द किया।",
+          balance: (n, b) => `${n} का बकाया ₹${b} है।`,
+          notFound: (n) => `${n} नाम का ग्राहक नहीं मिला।`,
+          askName: "किसका खाता है?",
+          askAmount: "कितनी रकम?",
+          items: (i) => `${i} खरीद सूची में जोड़ दिया।`,
+          listEmpty: "अभी कुछ नहीं।",
+          summary: (n, c, p, t, l) => `आज ${n} उधार एंट्री, कुल ₹${c}। ₹${p} मिले। कुल बकाया ₹${t}। खरीद सूची में ${l} चीज़ें।`,
+          sorry: "माफ़ कीजिए, समझ नहीं आया। फिर से बोलिए।",
+          yesNo: "हाँ या नहीं बोलिए।",
+          hints: ["रमेश के नाम 250 उधार जोड़ो", "रमेश का बकाया कितना है", "चावल और चीनी चाहिए", "आज का सारांश"]
+        }
+      };
+      const tr = () => T[lang];
+
+      /* ================= UI HELPERS ================= */
+      const messagesEl = $("messages"), liveEl = $("live"), statusEl = $("status"), micBtn = $("micBtn");
+      function addMsg(text, who) {
+        const d = document.createElement("div");
+        d.className = "message " + who; d.textContent = text;
+        messagesEl.appendChild(d); messagesEl.scrollTop = messagesEl.scrollHeight;
+      }
+      function setState(state, msg, isErr) {
+        micBtn.className = "mic " + (state || "");
+        statusEl.textContent = msg || ""; statusEl.className = "status" + (isErr ? " err" : "");
+      }
+      const idle = () => setState("", "Tap the mic and speak");
+
+      function renderDash() {
+        const cl = $("custList"); cl.innerHTML = "";
+        [...db.customers].sort((a, b) => b.balance - a.balance).forEach((c) => {
+          const r = document.createElement("div"); r.className = "row";
+          const n = document.createElement("span"); n.textContent = c.name;
+          const a = document.createElement("span"); a.className = "amt" + (c.balance > 0 ? " due" : ""); a.textContent = "₹" + c.balance;
+          const clr = document.createElement("button"); clr.className = "x"; clr.textContent = "₹0";
+          clr.title = "Clear credit"; clr.setAttribute("aria-label", "Clear credit of " + c.name);
+          clr.onclick = () => { if (confirm("Clear " + c.name + "'s credit to ₹0?")) { c.balance = 0; saveDb(); } };
+          const del = document.createElement("button"); del.className = "x"; del.textContent = "✕";
+          del.title = "Delete name"; del.setAttribute("aria-label", "Delete " + c.name);
+          del.onclick = () => { if (confirm("Delete " + c.name + "?")) { db.customers = db.customers.filter((z) => z !== c); saveDb(); } };
+          const box = document.createElement("span"); box.style.cssText = "display:flex;gap:6px;align-items:center";
+          box.append(a, clr, del);
+          r.append(n, box); cl.appendChild(r);
+        });
+        $("totalDue").textContent = "Total pending: ₹" + db.customers.reduce((s, c) => s + c.balance, 0);
+        const bl = $("buyList"); bl.innerHTML = "";
+        if (!db.list.length) { bl.textContent = "—"; }
+        db.list.forEach((it, i) => {
+          const r = document.createElement("div"); r.className = "row";
+          const n = document.createElement("span"); n.textContent = it;
+          const x = document.createElement("button"); x.className = "x"; x.textContent = "✕"; x.setAttribute("aria-label", "Remove " + it);
+          x.onclick = () => { db.list.splice(i, 1); saveDb(); };
+          r.append(n, x); bl.appendChild(r);
+        });
+      }
+      function renderHints() {
+        const h = $("hints"); h.innerHTML = "";
+        tr().hints.forEach((t) => {
+          const b = document.createElement("button"); b.type = "button"; b.textContent = "“" + t + "”";
+          b.onclick = () => handle(t); h.appendChild(b);
+        });
+      }
+
+      /* ================= TEXT-TO-SPEECH ================= */
+      const hasTTS = "speechSynthesis" in window;
+      let voices = [];
+      const loadVoices = () => { voices = hasTTS ? speechSynthesis.getVoices() : []; };
+      if (hasTTS) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
+      const norm = (l) => (l || "").replace("_", "-").toLowerCase();
+      function pickVoice(code) {
+        const c = norm(code);
+        return voices.find((v) => norm(v.lang) === c) || voices.find((v) => norm(v.lang).startsWith(c.split("-")[0])) || null;
+      }
+      function spoken(text) {
+        const word = { en: "rupees", ta: "ரூபாய்", hi: "रुपये" }[lang];
+        return text.replace(/₹\s?([\d,.]+)/g, (_, n) => n + " " + word);
+      }
+      function speak(text) {
+        return new Promise((resolve) => {
+          if (!hasTTS || !$("ttsOn").checked) return resolve();
+          speechSynthesis.cancel();
+          const u = new SpeechSynthesisUtterance(spoken(text));
+          u.lang = LANGS[lang]; u.rate = 0.95;
+          const v = pickVoice(LANGS[lang]); if (v) u.voice = v;
+          let done = false;
+          const fin = () => { if (done) return; done = true; clearTimeout(timer); resolve(); };
+          const timer = setTimeout(fin, 20000);
+          u.onstart = () => setState("speaking", "Speaking...");
+          u.onend = fin; u.onerror = fin;
+          speechSynthesis.speak(u);
+        });
+      }
+      async function say(text, listenAfter) {
+        addMsg(text, "bot");
+        await speak(text);
+        idle();
+        if (listenAfter && $("autoListen").checked) startListening();
+      }
+
+      /* ================= SPEECH-TO-TEXT ================= */
+      const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      let rec = null, listening = false;
+
+      const ERR = {
+        "not-allowed": "Microphone blocked. Allow mic permission (page must be on https or localhost).",
+        "service-not-allowed": "Speech service blocked. Use Chrome and open the page over https.",
+        "no-speech": "I didn't hear anything. Tap the mic and try again.",
+        "audio-capture": "No microphone found.",
+        "network": "Speech recognition needs an internet connection.",
+        "language-not-supported": "This language is not supported on this device."
+      };
+
+      /* Ask for mic permission explicitly first, so failures show a clear reason */
+      async function ensureMic() {
+        if (!window.isSecureContext) {
+          setState("", "Mic needs https. Open the hosted https link in Chrome (not the file, not WhatsApp).", true); return false;
+        }
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+          setState("", "This browser can't use the mic. Use Chrome (Android/desktop) or type below.", true); return false;
+        }
+        try {
+          const s = await navigator.mediaDevices.getUserMedia({ audio: true });
+          s.getTracks().forEach(t => t.stop()); return true;
+        } catch (e) {
+          setState("", e.name === "NotFoundError" ? "No microphone found."
+            : "Mic is blocked. Tap the lock icon by the address bar → allow Microphone, then reload.", true);
+          return false;
+        }
+      }
+
+      let starting = false;
+      async function startListening() {
+        if (!SR) { setState("", "Voice input isn't supported here. Use Chrome (Android/desktop) or type below.", true); return; }
+        if (listening || starting) return;
+        starting = true;
+        if (hasTTS) speechSynthesis.cancel();
+        const ok = await ensureMic();
+        starting = false;
+        if (!ok) return;
+        rec = new SR();
+        rec.lang = LANGS[lang]; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
+        let finalText = "", failed = false;
+        rec.onstart = () => { listening = true; liveEl.textContent = "…"; setState("listening", "Listening... speak now"); };
+        rec.onresult = (e) => {
+          let interim = "";
+          for (let i = e.resultIndex; i < e.results.length; i++) {
+            const r = e.results[i];
+            if (r.isFinal) finalText += r[0].transcript; else interim += r[0].transcript;
+          }
+          liveEl.textContent = (finalText + interim) || "…";
+        };
+        rec.onerror = (e) => { failed = true; if (e.error !== "aborted") setState("", ERR[e.error] || ("Voice error: " + e.error), true); };
+        rec.onend = () => {
+          listening = false;
+          const text = finalText.trim();
+          if (text) { liveEl.textContent = ""; handle(text); }
+          else { liveEl.textContent = ""; if (!failed) setState("", ERR["no-speech"], true); }
+        };
+        try { rec.start(); } catch (_) { /* already started */ }
+      }
+      function stopAll() {
+        if (rec && listening) { try { rec.abort(); } catch (_) { } }
+        listening = false; if (hasTTS) speechSynthesis.cancel();
+        pending = null; liveEl.textContent = ""; setState("", "Stopped.");
+      }
+
+      /* ================= PARSING ================= */
+      const W = "[\\p{L}\\p{M}]+", NB = "(?<![\\p{L}\\p{M}])", NA = "(?![\\p{L}\\p{M}])";
+      const wordRx = (list) => new RegExp(NB + "(?:" + list.join("|") + ")" + NA, "iu");
+      const YES = wordRx(["yes", "yeah", "yep", "ok", "okay", "confirm", "save", "correct", "sure", "haan", "han", "haa", "ha", "aamam", "amam", "aama", "ama", "sari", "seri", "theek", "thik", "हाँ", "हां", "ठीक", "ஆம்", "ஆமாம்", "சரி"]);
+      const NO = wordRx(["no", "nope", "cancel", "stop", "don't", "dont", "venda", "vendam", "vendaam", "illa", "illai", "nahi", "nahin", "mat", "नहीं", "नही", "रद्द", "இல்லை", "வேண்டாம்", "வேணாம்"]);
+      const STOP = new Set(("add credit udhaar udhar udhaaru kadan loan due balance how much what is the a an rupees rupee rs rupaye please pannunga panni pannu panunga " +
+        "check show tell me my paid payment received owe owes pending evlo evalo evvalavu baaki baki bakaya kitna kitne ku kku ko ka for to from of by and in list put " +
+        "today daily summary report innaiku aaj hisab " +
+        "के का की को नाम है कितना जोड़ो जोड़ बकाया बाकी उधार रुपये रुपए में से आज सारांश " +
+        "கடன் சேர் சேர்க்க எவ்வளவு பாக்கி ரூபாய் இன்றைய இன்று சுருக்கம் என்ன பணம்").split(" "));
+
+      function extractAmount(t) {
+        const m = t.replace(/(\d),(\d{3})/g, "$1$2").match(/\d+(?:\.\d+)?/);
+        return m ? Math.round(parseFloat(m[0])) : null;
+      }
+      function cleanName(n) {
+        n = n.replace(/(?:ுக்கு|க்கு|இடம்|ிடம்)$/u, "");
+        return n.charAt(0).toUpperCase() + n.slice(1);
+      }
+      function extractName(text) {
+        const t = text.replace(/[’']s(?![\p{L}])/giu, "").replace(/[.,!?]/g, " ");
+        let m = t.match(new RegExp(`(${W})\\s*-\\s*(?:ku|kku|ko|ka)${NA}`, "iu"))
+          || t.match(new RegExp(`(${W})\\s+(?:ko|ku|kku)${NA}`, "iu"))
+          || t.match(new RegExp(`${NB}(?:for|to|from|by|of)\\s+(${W})`, "iu"));
+        if (m && !STOP.has(m[1].toLowerCase())) return cleanName(m[1]);
+        for (const tok of t.split(/\s+/)) {
+          if (!tok || /\d/.test(tok)) continue;
+          if (STOP.has(tok.toLowerCase())) continue;
+          if (!/^[\p{L}\p{M}]+$/u.test(tok)) continue;
+          return cleanName(tok);
+        }
+        return null;
+      }
+      function lev(a, b) {
+        const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
+        for (let j = 0; j <= b.length; j++) d[0][j] = j;
+        for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++)
+          d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+        return d[a.length][b.length];
+      }
+      function findCustomer(name) {
+        if (!name) return null;
+        const n = name.toLowerCase(); let best = null, bd = 99;
+        for (const c of db.customers) {
+          for (const cand of [c.name, ...(c.alias || [])]) {
+            const x = cand.toLowerCase();
+            let d = lev(x, n);
+            if (n.length >= 3 && (x.startsWith(n) || n.startsWith(x))) d = 0;
+            if (d < bd) { bd = d; best = c; }
+          }
+        }
+        const limit = n.length >= 5 ? 2 : n.length >= 4 ? 1 : 0;
+        return bd <= limit ? best : null;
+      }
+      function splitItems(s) {
+        return s.split(/\s*(?:,|\band\b|\baur\b|மற்றும்|और)\s*/iu).map((x) => x.trim()).filter(Boolean);
+      }
+
+      function parseLocal(text) {
+        const t = text.toLowerCase().trim();
+        const amount = extractAmount(t);
+        const out = { intent: "unknown", customer: null, amount, items: [] };
+
+        const DEL = /(delete|remove|clear|hatao|hata do|hata|हटाओ|हटा|मिटा|நீக்கு|அழி)/u;
+        if (DEL.test(t)) {
+          const credit = /(credit|balance|due|pending|udhaar|udhar|kadan|baaki|baki|उधार|बकाया|बाकी|கடன்|பாக்கி)/u.test(t);
+          out.intent = credit ? "clear_credit" : "delete_customer";
+          out.customer = extractName(text.replace(new RegExp(DEL.source, "giu"), " "));
+          return out;
+        }
+
+        if (amount == null && /(summary|report|today|daily|innaiku|innikku|aaj|hisab|हिसाब|सारांश|இன்று|இன்றைய|சுருக்கம்)/u.test(t)) { out.intent = "daily_summary"; return out; }
+
+        let m = t.match(/(?:add|put|include)\s+(.+?)\s+(?:to|in|into|on)\s+(?:the\s+|my\s+)?(?:purchase\s+|shopping\s+|buy\s+)?(?:list|cart)/u)
+          || t.match(/^(.+?)\s+(?:venum|vendum|வேண்டும்|வேணும்|chahiye|चाहिए)/u)
+          || (amount == null ? t.match(/(?:need|buy|order)\s+(.+)/u) : null);
+        if (m) { out.intent = "add_items"; out.items = splitItems(m[1]); if (out.items.length) return out; out.intent = "unknown"; }
+
+        const isPay = /(paid|payment|received|repaid|returned|vanginen|vaangi|thirumba|bhugtan|jama|जमा|चुकाया|चुकता|मिले|செலுத்|வசூல்|திருப்பி)/u.test(t);
+        const isBal = /(balance|owe|owes|pending|baaki|baki|bakaya|evlo|evalo|evvalavu|kitna|kitne|how much|பாக்கி|எவ்வளவு|बाकी|बकाया|कितना|कितने)/u.test(t);
+        const isCred = /(credit|udhaar|udhar|udhaaru|kadan|loan|उधार|उधारी|கடன்|கிரெடிட்)/u.test(t);
+        const isAdd = /(add|pannunga|panni|जोड़|சேர்)/u.test(t);
+
+        if (isPay) out.intent = "add_payment";
+        else if (isBal && amount == null) out.intent = "check_balance";
+        else if (isCred || (amount != null && isAdd)) out.intent = "add_credit";
+        else return out;
+        out.customer = extractName(text);
+        return out;
+      }
+      async function parseWithApi(text) {
+        const r = await fetch(API_URL, {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ transcript: text, language: lang, customers: db.customers.map((c) => c.name) })
+        });
+        if (!r.ok) throw new Error("API " + r.status);
+        const j = await r.json();
+        return {
+          intent: j.intent || "unknown", customer: j.customer || null,
+          amount: typeof j.amount === "number" ? j.amount : null, items: Array.isArray(j.items) ? j.items : []
+        };
+      }
+      async function parse(text) {
+        if (API_URL) { try { return await parseWithApi(text); } catch (e) { console.warn("API failed, using local parser", e); } }
+        return parseLocal(text);
+      }
+
+      /* ================= CONVERSATION LOGIC ================= */
+      let pending = null; // {kind:"confirm"|"need", field?, action}
+
+      async function handle(text) {
+        addMsg(text, "user");
+        setState("thinking", "Thinking...");
+        if (pending) return handlePending(text);
+        const p = await parse(text);
+        return runIntent(p);
+      }
+
+      async function handlePending(text) {
+        const pd = pending;
+        if (pd.kind === "confirm") {
+          if (NO.test(text)) { pending = null; return say(tr().cancelled); }
+          if (YES.test(text)) { pending = null; return commit(pd.action); }
+          return say(tr().yesNo, true);
+        }
+        if (pd.field === "customer") {
+          const name = extractName(text) || (text.trim().split(/\s+/)[0] || null);
+          if (!name) return say(tr().askName, true);
+          pd.action.customer = cleanName(name);
+        } else if (pd.field === "amount") {
+          const a = extractAmount(text);
+          if (a == null) return say(tr().askAmount, true);
+          pd.action.amount = a;
+        }
+        pending = null;
+        return runIntent(pd.action);
+      }
+
+      const DM = {
+        en: { del: (n) => `Delete ${n} from the list? Say yes to confirm.`, clr: (n) => `Clear ${n}'s balance to ₹0? Should I save it?`, deleted: (n) => `${n} removed.` },
+        ta: { del: (n) => `${n} பெயரை நீக்கட்டுமா?`, clr: (n) => `${n} பாக்கியை ₹0 ஆக்கட்டுமா?`, deleted: (n) => `${n} நீக்கப்பட்டது.` },
+        hi: { del: (n) => `${n} को सूची से हटाऊँ?`, clr: (n) => `${n} का बकाया ₹0 कर दूँ?`, deleted: (n) => `${n} हटा दिया।` }
+      };
+
+      async function runIntent(a) {
+        const t = tr();
+        switch (a.intent) {
+          case "delete_customer":
+          case "clear_credit": {
+            if (!a.customer) { pending = { kind: "need", field: "customer", action: a }; return say(t.askName, true); }
+            const c = findCustomer(a.customer);
+            if (!c) return say(t.notFound(a.customer));
+            a.customer = c.name;
+            pending = { kind: "confirm", action: a };
+            return say(a.intent === "delete_customer" ? DM[lang].del(c.name) : DM[lang].clr(c.name), true);
+          }
+          case "add_credit":
+          case "add_payment": {
+            if (!a.customer) { pending = { kind: "need", field: "customer", action: a }; return say(t.askName, true); }
+            if (a.amount == null || a.amount <= 0) { pending = { kind: "need", field: "amount", action: a }; return say(t.askAmount, true); }
+            const known = findCustomer(a.customer); if (known) a.customer = known.name;
+            pending = { kind: "confirm", action: a };   // NEVER save money before yes
+            return say(a.intent === "add_credit" ? t.confirmCredit(a.customer, a.amount) : t.confirmPay(a.customer, a.amount), true);
+          }
+          case "check_balance": {
+            if (!a.customer) { pending = { kind: "need", field: "customer", action: a }; return say(t.askName, true); }
+            const c = findCustomer(a.customer);
+            return say(c ? t.balance(c.name, c.balance) : t.notFound(a.customer));
+          }
+          case "add_items": {
+            const items = (a.items || []).map((s) => String(s).trim()).filter(Boolean);
+            if (!items.length) return say(t.sorry, true);
+            items.forEach((i) => { if (!db.list.some((x) => x.toLowerCase() === i.toLowerCase())) db.list.push(i); });
+            saveDb(); return say(t.items(items.join(", ")));
+          }
+          case "daily_summary": {
+            const start = new Date(); start.setHours(0, 0, 0, 0);
+            const today = db.tx.filter((x) => x.ts >= start.getTime());
+            const credits = today.filter((x) => x.type === "credit");
+            const sum = (arr) => arr.reduce((s, x) => s + x.amount, 0);
+            const paid = sum(today.filter((x) => x.type === "payment"));
+            const total = db.customers.reduce((s, c) => s + c.balance, 0);
+            return say(t.summary(credits.length, sum(credits), paid, total, db.list.length));
+          }
+          default:
+            return say(t.sorry, true);
+        }
+      }
+
+      function commit(a) {
+        if (a.intent === "delete_customer") {
+          const d = findCustomer(a.customer);
+          if (d) db.customers = db.customers.filter((z) => z !== d);
+          saveDb(); return say(DM[lang].deleted(a.customer));
+        }
+        if (a.intent === "clear_credit") {
+          const d = findCustomer(a.customer);
+          if (d) d.balance = 0;
+          saveDb(); return say(tr().saved(a.customer, 0));
+        }
+        let c = findCustomer(a.customer);
+        if (!c) { c = { name: a.customer, balance: 0, alias: [] }; db.customers.push(c); }
+        if (a.intent === "add_credit") c.balance += a.amount;
+        else c.balance = Math.max(0, c.balance - a.amount);
+        db.tx.push({ ts: Date.now(), type: a.intent === "add_credit" ? "credit" : "payment", customer: c.name, amount: a.amount });
+        saveDb();
+        return say(tr().saved(c.name, c.balance));
+      }
+
+      /* ================= EVENTS ================= */
+      micBtn.addEventListener("click", () => { (listening && rec) ? rec.stop() : startListening(); });
+      $("stopBtn").addEventListener("click", stopAll);
+      $("clearBtn").addEventListener("click", () => { messagesEl.innerHTML = ""; addMsg(tr().hello, "bot"); });
+      $("resetBtn").addEventListener("click", () => { if (confirm("Reset all demo data?")) { db = seed(); saveDb(); } });
+      $("chatForm").addEventListener("submit", (e) => {
+        e.preventDefault(); const v = $("prompt").value.trim(); if (!v) return;
+        $("prompt").value = ""; handle(v);
+      });
+      $("langSel").value = lang;
+      $("langSel").addEventListener("change", (e) => {
+        stopAll(); lang = e.target.value; localStorage.setItem("kirana.lang", lang); renderHints(); idle();
+        if (hasTTS && !pickVoice(LANGS[lang])) setState("", "No voice installed for this language — add it in phone Settings → Text-to-speech.", true);
+        addMsg(tr().hello, "bot");
+      });
+      window.addEventListener("beforeunload", () => { if (hasTTS) speechSynthesis.cancel(); });
+
+      /* ================= INIT ================= */
+      addMsg(tr().hello, "bot"); renderHints(); renderDash();
+      if (!window.isSecureContext) setState("", "Mic will not work from a file or WhatsApp. Host this page on https (Netlify Drop) and open it in Chrome.", true);
+      else if (!SR) setState("", "Voice input needs Chrome. You can still type below.", true);
+    })();
+  </script>
+</body>
+
+</html>
