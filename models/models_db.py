@@ -1,7 +1,17 @@
+
 import uuid
 from datetime import datetime
+
 from sqlalchemy import (
-    Column, String, Integer, BigInteger, Boolean, DateTime, Float, ForeignKey, Text, JSON
+    Column,
+    String,
+    Integer,
+    Boolean,
+    DateTime,
+    Float,
+    ForeignKey,
+    Text,
+    JSON
 )
 from sqlalchemy.orm import declarative_base, relationship
 
@@ -16,8 +26,14 @@ class Shop(Base):
     owner_phone = Column(String(20), unique=True, nullable=False)
     default_language = Column(String(10), default="ta", nullable=False)
     address = Column(String(500), nullable=True)
+
     created_at = Column(DateTime, default=datetime.utcnow, nullable=False)
-    updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow, nullable=False)
+    updated_at = Column(
+        DateTime,
+        default=datetime.utcnow,
+        onupdate=datetime.utcnow,
+        nullable=False
+    )
 
     users = relationship("User", back_populates="shop", cascade="all, delete-orphan")
     customers = relationship("Customer", back_populates="shop", cascade="all, delete-orphan")
@@ -32,10 +48,16 @@ class User(Base):
     shop_id = Column(String(36), ForeignKey("shops.id", ondelete="CASCADE"), nullable=False)
     phone = Column(String(20), unique=True, nullable=False)
     name = Column(String(255), nullable=False)
-    role = Column(String(20), default="OWNER", nullable=False)  # OWNER, ASSISTANT
+    role = Column(String(20), default="OWNER", nullable=False)
+
     last_login_at = Column(DateTime, nullable=True)
     created_at = Column(DateTime, default=datetime.utcnow, nullable=False)
-    updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow, nullable=False)
+    updated_at = Column(
+        DateTime,
+        default=datetime.utcnow,
+        onupdate=datetime.utcnow,
+        nullable=False
+    )
 
     shop = relationship("Shop", back_populates="users")
 
@@ -47,11 +69,20 @@ class Customer(Base):
     shop_id = Column(String(36), ForeignKey("shops.id", ondelete="CASCADE"), nullable=False)
     name = Column(String(255), nullable=False)
     phone = Column(String(20), nullable=True)
-    balance_paise = Column(BigInteger, default=0, nullable=False)  # Integer paise
+
+    # Customer balance stored in whole rupees
+    balance_rupees = Column(Integer, default=0, nullable=False)
+
     is_deleted = Column(Boolean, default=False, nullable=False)
     deleted_at = Column(DateTime, nullable=True)
+
     created_at = Column(DateTime, default=datetime.utcnow, nullable=False)
-    updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow, nullable=False)
+    updated_at = Column(
+        DateTime,
+        default=datetime.utcnow,
+        onupdate=datetime.utcnow,
+        nullable=False
+    )
 
     shop = relationship("Shop", back_populates="customers")
     aliases = relationship("CustomerAlias", back_populates="customer", cascade="all, delete-orphan")
@@ -77,14 +108,20 @@ class Transaction(Base):
     shop_id = Column(String(36), ForeignKey("shops.id", ondelete="CASCADE"), nullable=False)
     customer_id = Column(String(36), ForeignKey("customers.id", ondelete="CASCADE"), nullable=False)
     user_id = Column(String(36), nullable=True)
+
     type = Column(String(20), nullable=False)  # credit, payment, clear
-    amount_paise = Column(BigInteger, nullable=False)  # Strictly positive integer paise
-    previous_balance_paise = Column(BigInteger, default=0, nullable=False)
-    new_balance_paise = Column(BigInteger, default=0, nullable=False)
-    source = Column(String(20), default="voice", nullable=False)  # voice, typed, sync
+
+    # All transaction amounts stored in whole rupees
+    amount_rupees = Column(Integer, nullable=False)
+    previous_balance_rupees = Column(Integer, default=0, nullable=False)
+    new_balance_rupees = Column(Integer, default=0, nullable=False)
+
+    source = Column(String(20), default="voice", nullable=False)
     raw_transcript = Column(Text, nullable=True)
-    confirmed = Column(Boolean, default=False, nullable=False)  # Safety rule: must be True
+    confirmed = Column(Boolean, default=False, nullable=False)
+
     idempotency_key = Column(String(64), unique=True, nullable=False)
+
     is_deleted = Column(Boolean, default=False, nullable=False)
     deleted_at = Column(DateTime, nullable=True)
     created_at = Column(DateTime, default=datetime.utcnow, nullable=False)
@@ -98,12 +135,19 @@ class PurchaseItem(Base):
 
     id = Column(String(36), primary_key=True, default=lambda: str(uuid.uuid4()))
     shop_id = Column(String(36), ForeignKey("shops.id", ondelete="CASCADE"), nullable=False)
+
     item_name = Column(String(255), nullable=False)
     quantity = Column(Integer, default=1, nullable=False)
     unit = Column(String(50), default="packets", nullable=False)
     checked = Column(Boolean, default=False, nullable=False)
+
     created_at = Column(DateTime, default=datetime.utcnow, nullable=False)
-    updated_at = Column(DateTime, default=datetime.utcnow, onupdate=datetime.utcnow, nullable=False)
+    updated_at = Column(
+        DateTime,
+        default=datetime.utcnow,
+        onupdate=datetime.utcnow,
+        nullable=False
+    )
 
     shop = relationship("Shop", back_populates="purchase_items")
 
@@ -115,7 +159,10 @@ class ParseLog(Base):
     shop_id = Column(String(36), nullable=True)
     language = Column(String(10), nullable=False)
     parser_type = Column(String(50), default="claude_haiku", nullable=False)
+
+    # Confidence is an AI score, not a money value
     confidence = Column(Float, default=1.0, nullable=False)
+
     detected_intent = Column(String(50), nullable=False)
     clarification_needed = Column(Boolean, default=False, nullable=False)
     latency_ms = Column(Integer, default=0, nullable=False)
@@ -128,9 +175,11 @@ class AuditLog(Base):
     id = Column(String(36), primary_key=True, default=lambda: str(uuid.uuid4()))
     shop_id = Column(String(36), nullable=True)
     user_id = Column(String(36), nullable=True)
-    action = Column(String(100), nullable=False)  # TRANSACTION_CREATED, CUSTOMER_DELETED, etc.
+
+    action = Column(String(100), nullable=False)
     entity_type = Column(String(50), nullable=False)
     entity_id = Column(String(36), nullable=True)
     metadata_json = Column(JSON, nullable=True)
     ip_address = Column(String(45), nullable=True)
+
     created_at = Column(DateTime, default=datetime.utcnow, nullable=False)

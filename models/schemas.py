@@ -34,8 +34,8 @@ class ParseResponse(BaseModel):
     amount: Optional[int] = Field(
         default=None, description="Extracted transaction amount in Rupees"
     )
-    amount_paise: Optional[int] = Field(
-        default=None, description="Transaction amount in integer paise (amount * 100)"
+    amount_rupees: Optional[int] = Field(
+        default=None, description="Transaction amount in whole integer rupees"
     )
     items: List[str] = Field(
         default_factory=list, description="List of items for add_items intent"
@@ -70,7 +70,7 @@ class CustomerAliasSchema(BaseModel):
 class CustomerBase(BaseModel):
     name: str
     phone: Optional[str] = None
-    balance_paise: int = 0
+    balance_rupees: int = 0
     aliases: List[str] = Field(default_factory=list)
     is_deleted: bool = False
 
@@ -79,7 +79,7 @@ class TransactionCreate(BaseModel):
     customer_id: str
     customer_name: str
     type: Literal["credit", "payment", "clear"]
-    amount_paise: int = Field(..., gt=0, le=10000000, description="Amount in integer paise (<= 1,00,000 INR)")
+    amount_rupees: int = Field(..., gt=0, le=10000000, description="Amount in integer rupees (<= 1,00,000 INR)")
     source: Literal["voice", "typed", "sync"] = "voice"
     raw_transcript: Optional[str] = None
     confirmed: bool = Field(..., description="Must be explicitly True")
@@ -126,5 +126,5 @@ class InvoiceOCRResponse(BaseModel):
     invoice_number: Optional[str] = None
     supplier_name: Optional[str] = None
     detected_items: List[str]
-    total_amount_rupees: Optional[float] = None
+    total_amount_rupees: Optional[int] = None
     confidence: float

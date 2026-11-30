@@ -35,15 +35,23 @@ app.add_middleware(
 )
 
 
-# Security: X-Service-API-Key validation middleware
+
 @app.middleware("http")
 async def verify_service_api_key(request: Request, call_next):
-    # Public endpoints that do not require internal key
+
+    # Public endpoints
     if request.url.path in ("/health", "/docs", "/openapi.json", "/redoc"):
         return await call_next(request)
 
+    # Allow requests only from the local computer without a key
+    client_host = request.client.host if request.client else ""
+
+    if client_host in ("127.0.0.1", "::1"):
+        return await call_next(request)
+
+    # Require API key for other connections
     key = request.headers.get("X-Service-API-Key")
-    # For local testing or if key matches
+
     if not settings.SERVICE_API_KEY or key == settings.SERVICE_API_KEY:
         return await call_next(request)
 
@@ -51,6 +59,8 @@ async def verify_service_api_key(request: Request, call_next):
         status_code=status.HTTP_401_UNAUTHORIZED,
         content={"detail": "Invalid or missing X-Service-API-Key header"}
     )
+
+
 
 
 @app.get("/health")
